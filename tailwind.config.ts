@@ -57,6 +57,23 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        atm: {
+          blue: "hsl(var(--atm-blue))",
+          teal: "hsl(var(--atm-teal))",
+          dark: "hsl(var(--atm-dark))",
+          light: "hsl(var(--atm-light))",
+        },
+      },
+      backgroundImage: {
+        "gradient-primary": "var(--gradient-primary)",
+        "gradient-card": "var(--gradient-card)",
+      },
+      boxShadow: {
+        atm: "var(--shadow-atm)",
+        "card-soft": "var(--shadow-card)",
+      },
+      transitionTimingFunction: {
+        smooth: "var(--transition-smooth)",
       },
       borderRadius: {
         lg: "var(--radius)",
